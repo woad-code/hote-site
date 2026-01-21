@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;    
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.6rem;
+    background: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: #333;
+    text-decoration: none;
+}
+
+h1,h2 {
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+p {
+    margin: 1rem 0;
+}
+
+img {
+    width: 100%;
+}
+
+.text-center {
+    text-align: center;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--dark);
+    opacity: 0.8;
+    width: 100%;
+    height: 70px;
+    color: #fff;
+    padding: 0 3rem;
+    position: fixed;
+    top: 0;
+}
+nav ul{
+    display: flex;
+}
+.navbar a{
+    color: #fff;
+    padding: 1rem 2rem;
+    margin: 0 .5rem;
+}
+.navbar a:hover{
+    border-bottom: 2px solid var(--warning);
+}
+.navbar .brand{
+    font-weight: 400;
+}
+.navbar h1{
+    font-size: 3rem;
+}
+.navbar span{
+    color: var(--warning);
+}
+.main-header {
+    background-image: url('../img/bg-1.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: #fff;
+    position: relative;
+}
+.main-header .content{
+    width: auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;   
+}
+.main-header::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+}
+.main-header *{
+    z-index: 5;
+}
+.main-header .content h1{
+    font-size: 5rem;
+}
+.main-header .content p{
+    font-size: 2.4rem;
+    max-width: 60rem;
+    margin: 2rem 0.3rem;
+}
+.flex-items{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+}
+.flex-items > div{
+    padding: 2rem;
+    flex-basis: 100%;
+}
+.icons{
+    padding: 3rem;
+}
+.icons h3{
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+.icons i{
+    background-color: var(--secondary);
+    color: #fff;
+    border-radius: 50%;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+#home{
+    color: #fff;
+}
+
+.about .column-2 img{
+    width: 500px;
+    height: 500px;}
+.column,.column-2{
+    overflow: hidden;
+    transition: 300ms all ease-in;
+}
+.column img:hover,.column-2 img:hover{
+    transition: 300ms all ease-in;
+
+    transform: scale(1.02);
+    opacity: .9;
+}
+#about h2{
+    font-size: 4rem;
+    font-weight: 400;
+    color: #fff;
+}
+#about p{
+    margin: 2rem 0;
+    color: #fff;
+}
+.flex-grid .row .column{
+    overflow: hidden;
+}
+.flex-grid .row .column img:hover{
+    transition: 500ms all ease-in;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transform: scale(1.02);
+    opacity: .8;
+}
+
+.form{
+    height: 100%;
+    height: 100%;
+}
+.form-controller{
+    display: flex;
+    flex-direction: column;
+    margin: 1rem 0;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+.form-controller input{
+    width: 100%;
+    padding: .8rem;
+    border: none;
+    outline: none;
+    transition: 500ms all ease-in-out;
+}
+.form-controller label{
+    font-weight: 400;
+}
+.form-controller input:focus{
+    border: 2px solid var(--primary);
+}
+.myform{
+    width: 100%;
+    height: 100%;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    height: 150px;
+}
+.footer a i {
+    color: rgb(226, 32, 32);
+    transition: all 300ms;
+    margin: 0 .5rem;
+}
+.footer a i:hover{
+    margin: 0 1rem;
+    opacity: .8;
+}
+@media (max-width:824px) {
+    .section-header h2{
+        font-size: 3.5rem;
+    }
+    .section-header p{
+        font-size: 2rem;
+    }
+    #gallery{
+        display: flex;
+        flex-direction: column;
+    }
+    #gallery .column{
+        flex-basis: 100%;
+    }
+    .flex-items{
+        display: flex;
+        flex-direction: column;
+    }
+    .flex-items .card-head img{
+        height: 250px;
+        width: 250px;
+    }
+}
